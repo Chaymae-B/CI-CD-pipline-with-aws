@@ -64,8 +64,8 @@
 
     <main>
         <form id="myForm">
-            <label for="name">Chaymae:</label>
-            <input type="text" id="name" placeholder="Chaymae" required>
+            <label for="name">Shaymaa:</label>
+            <input type="text" id="name" placeholder="Shaymaa" required>
             <button type="submit">Submit</button>
         </form>
 
